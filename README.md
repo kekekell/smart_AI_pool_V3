@@ -4,6 +4,8 @@
 
 以 STM32H750 为核心控制器，面向工业蓄水池场景的多模态智能监测平台。系统集成多源水质传感、AI 视觉识别、边缘智能预测性维护、云端 DeepSeek 辅助决策、TouchGFX 本地交互以及 ESP32 网页远程监控，构建“本地 + 云端”双层 AI 协同架构。
 
+![系统实物展示](docs/images/hardware_product.jpg)
+
 ## 项目简介
 
 针对传统工业蓄水池监测数据维度单一、实时性差等痛点，本系统以 STM32H750（ARM Cortex-M7）为主控，基于 FreeRTOS 构建多任务实时架构，融合以下能力：
@@ -62,6 +64,8 @@
 - 应用层接口：`AI_Init()` / `AI_Run()` / `AI_GetResult()`
 - 推理结果经 `AIViewdataHandle` 队列驱动 GUI 更新与控制决策
 
+![本地视觉 AI 识别结果](docs/images/result_vision.jpg)
+
 ### 边缘智能（NanoEdge AI）
 
 - 输入：MPU6050 三轴加速度信号
@@ -69,12 +73,16 @@
 - 核心接口：`neai_classification_init()`、`neai_classification()`、`neai_get_id()`、`neai_get_class_name()` 等
 - 用于设备运行状态在线学习与预测性维护
 
+![边缘 AI 流体状态识别](docs/images/result_edge_ai.jpg)
+
 ### 云端 DeepSeek 协同
 
 - 架构：STM32H750 ↔ ESP32 ↔ Python 服务器 ↔ DeepSeek API
 - 触发方式：语音触发、网页触发、TouchGFX 预设问题触发
 - 功能：结合传感器实时数据与 AI 视觉结果进行水质分析、设备评估与维护建议生成
 - 通信安全：`WiFiClientSecure` TLS 加密 + Bearer Token 认证
+
+![云端 AI 分析结果](docs/images/result_cloud_ai.jpg)
 
 ## 性能指标
 
@@ -89,6 +97,12 @@
 | 报警响应时间 | ≤ 500 ms |
 | AI 识别平均推理时间 | 70 ms |
 
+## 网页上位机
+
+ESP32 通过 WiFi 将传感器数据上报至 Python 服务器，浏览器端实时展示五路传感器数据、历史趋势与 AI 分析结果。
+
+![网页上位机](docs/images/web_dashboard.png)
+
 ## 硬件资源
 
 - 主控：STM32H750 核心板
@@ -98,6 +112,11 @@
 - 无线通信：ESP32（WiFi）
 - 存储：SD 卡（4-bit 模式，FatFs 文件系统）
 - 协议：BSP 帧协议（帧头 `AA 55`，帧尾 `FB`）、JSON 协议
+
+| 整机外观 | 扩展板 PCB |
+| --- | --- |
+| ![整机外观](docs/images/hardware_case.jpg) | ![扩展板 PCB 版图](docs/images/hardware_pcb.png) |
+| ![报警指示板](docs/images/hardware_alarm_board.jpg) | ![系统实物](docs/images/hardware_product.jpg) |
 
 ## 软件界面
 
@@ -111,6 +130,18 @@ TouchGFX 共设计 6 个交互界面：
 | `control_screen` | 10 路执行器手动控制 |
 | `setting_screen` | 5 路传感器阈值上下限配置 |
 | `ai_analysis_screen` | DeepSeek 云端分析结果展示与预设问题触发 |
+
+### TouchGFX 界面设计
+
+| 主页仪表盘 | AI 分析页 |
+| --- | --- |
+| ![主页仪表盘](docs/images/touchgfx_main.png) | ![AI 分析页](docs/images/touchgfx_ai.png) |
+
+![手动控制页](docs/images/touchgfx_control.png)
+
+### 实机显示
+
+![传感器数据显示](docs/images/lcd_sensor.jpg)
 
 ## 目录结构
 
