@@ -2,7 +2,9 @@
 
 > 项目代号：`smart_AI_pool_V3`
 
-以 STM32H750 为核心控制器，面向工业蓄水池场景的多模态智能监测平台。系统集成多源水质传感、AI 视觉识别、边缘智能预测性维护、TouchGFX 本地交互与语音交互，基于 FreeRTOS 构建多任务实时架构。
+以 STM32H750 为核心控制器，面向工业蓄水池场景的多模态智能监测平台。系统集成多源水质传感、AI 视觉识别、边缘智能预测性维护、TouchGFX 本地交互、语音交互以及云端 DeepSeek 辅助决策，基于 FreeRTOS 构建多任务实时架构。
+
+> **说明**：当前仓库仅包含 STM32H750 端相关代码，ESP32 及服务器端代码暂未包含在本仓库中。
 
 ![系统实物展示](docs/images/hardware_product.jpg)
 
@@ -15,6 +17,7 @@
 - **边缘智能**：NanoEdge AI 在线学习设备运行特征，实现预测性维护
 - **智能控制**：多源指令归一化仲裁，驱动 10 路执行器
 - **本地交互**：TouchGFX 六界面触摸 GUI + 语音播报 + LED/蜂鸣器报警
+- **云端协同**：DeepSeek API 智能问答与辅助决策（ESP32/服务器端代码暂未包含在本仓库）
 
 ## 主要特性
 
@@ -24,6 +27,7 @@
 | AI 视觉识别 | 基于 MobileNet 迁移学习 + TFLite INT8 量化 + ST AI Runtime 离线推理 |
 | AI 模型训练 | TensorFlow 迁移学习、数据增强、混淆矩阵评估、模型量化与部署 |
 | AI 预测性维护 | NanoEdge AI 基于 MPU6050 三轴加速度进行流体状态分类 |
+| 双层 AI 协同 | 边缘 4 分类推理控泵 + 云端 DeepSeek 辅助决策 |
 | 多任务实时调度 | FreeRTOS 9 个并发任务、15 个消息队列、5 个信号量 |
 | TouchGFX GUI | 6 个交互界面，DMA2D 硬件加速，30 FPS 流畅显示 |
 | 多通道交互 | 触摸屏、语音模块（UART4）、串口指令（USART1） |
@@ -106,6 +110,17 @@
 | --- | --- |
 | ![NanoEdge AI 训练结果](docs/images/neai_training.png) | ![边缘 AI 流体状态识别](docs/images/result_edge_ai.jpg) |
 
+### 云端 DeepSeek 协同
+
+> 注：以下为系统云端协同方案设计，ESP32 及服务器端代码暂未包含在本仓库中。
+
+- 架构：STM32H750 ↔ ESP32 ↔ Python 服务器 ↔ DeepSeek API
+- 触发方式：语音触发、网页触发、TouchGFX 预设问题触发
+- 功能：结合传感器实时数据与 AI 视觉结果进行水质分析、设备评估与维护建议生成
+- 通信安全：`WiFiClientSecure` TLS 加密 + Bearer Token 认证
+
+![云端 AI 分析结果](docs/images/result_cloud_ai.jpg)
+
 ## 性能指标
 
 | 指标 | 参数 |
@@ -142,7 +157,7 @@ TouchGFX 共设计 6 个交互界面：
 | `data_screen` | 历史数据分页浏览与异常快照 |
 | `control_screen` | 10 路执行器手动控制 |
 | `setting_screen` | 5 路传感器阈值上下限配置 |
-| `ai_analysis_screen` | AI 分析结果展示与交互 |
+| `ai_analysis_screen` | DeepSeek 云端分析结果展示与预设问题触发 |
 
 ### TouchGFX 界面设计
 
