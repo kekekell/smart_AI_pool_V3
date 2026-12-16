@@ -1,0 +1,68 @@
+[
+  {
+    "extract_features": {
+      "input_dimension": {
+        "n_samples": 895,
+        "n_features": 5,
+        "n_channels": 3
+      },
+      "output_dimension": {
+        "n_samples": 895,
+        "n_features": 12,
+        "n_channels": 3
+      },
+      "context": {
+        "_frozen": false,
+        "fft_size": null
+      },
+      "features": [
+        "minimum",
+        "clearance_factor",
+        "skewness",
+        "kurtosis",
+        "mean",
+        "n95",
+        "shape_factor",
+        "n5",
+        "var",
+        "rms",
+        "line_integral",
+        "std"
+      ],
+      "entropy_bins": 20
+    }
+  },
+  {
+    "pooling": {
+      "input_dimension": {
+        "n_samples": 895,
+        "n_features": 12,
+        "n_channels": 3
+      },
+      "output_dimension": {
+        "n_samples": 895,
+        "n_features": 10,
+        "n_channels": 3
+      },
+      "context": null,
+      "strategy": "max",
+      "output_percentage": 87,
+      "n_windows": 1
+    }
+  },
+  {
+    "absolute": {
+      "input_dimension": {
+        "n_samples": 895,
+        "n_features": 10,
+        "n_channels": 3
+      },
+      "output_dimension": {
+        "n_samples": 895,
+        "n_features": 10,
+        "n_channels": 3
+      },
+      "context": null
+    }
+  }
+]

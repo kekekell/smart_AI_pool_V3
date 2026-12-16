@@ -1,0 +1,31 @@
+[
+  {
+    "extract_features": {
+      "features": [
+        "minimum",
+        "clearance_factor",
+        "skewness",
+        "kurtosis",
+        "mean",
+        "n95",
+        "shape_factor",
+        "n5",
+        "var",
+        "rms",
+        "line_integral",
+        "std"
+      ],
+      "entropy_bins": 20
+    }
+  },
+  {
+    "pooling": {
+      "strategy": "max",
+      "output_percentage": 87,
+      "n_windows": 1
+    }
+  },
+  {
+    "absolute": {}
+  }
+]

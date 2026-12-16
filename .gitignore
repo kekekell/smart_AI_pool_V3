@@ -1,0 +1,11 @@
+build
+mx.scratch
+!.settings
+/拆分的软著/
+/模拟日志.txt
+/FatFs_use.txt
+*.o
+*.d
+*.elf
+*.map
+*.hex

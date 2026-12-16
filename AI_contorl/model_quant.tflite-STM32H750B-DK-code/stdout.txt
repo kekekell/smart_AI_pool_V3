@@ -1,0 +1,65 @@
+>>> stedgeai generate --model model_quant1.tflite --optimization time --target stm32f4 --name network --workspace workspace --output output
+ST Edge AI Core v4.0.1-20581 7ed50de05
+Creating c (debug) info json file network_c_info.json
+ Exec/report summary (generate)
+ -----------------------------------------------------------------------------------------------------------------------------------------
+ model file         :   model_quant1.tflite                                     
+ type               :   tflite                                                                                                            
+ c_name             :   network                                                                                                           
+ compression        :   lossless                                                                                                          
+ options            :   allocate-inputs, allocate-outputs, use-lite-runtime, use-st-ai                                                    
+ optimization       :   time                                                                                                              
+ target/series      :   stm32f4                                                                                                           
+ workspace dir      :   workspace                                               
+ output dir         :   output                                                  
+ model_fmt          :   sa/ua per tensor                                                                                                  
+ model_name         :   model_quant1                                                                                                      
+ model_hash         :   0x8067b54293bd69d0678f5e652b443a67                                                                                
+ params #           :   211,364 items (214.44 KiB)                                                                                        
+ -----------------------------------------------------------------------------------------------------------------------------------------
+ input 1/1          :   'serving_default_ke..tensor_860', uint8(1x128x128x3), 48.00 KBytes, QLinear(0.007750865,129,uint8), activations   
+ output 1/1         :   'conversion_31', uint8(1x4), 4 Bytes, QLinear(0.003906250,0,uint8), activations                                   
+ macc               :   13,420,280                                                                                                        
+ weights (ro)       :   219,584 B (214.44 KiB) (1 segment) / -625,872(-74.0%) vs float model                                              
+ activations (rw)   :   102,656 B (100.25 KiB) (1 segment) *                                                                              
+ ram (total)        :   102,656 B (100.25 KiB) = 102,656 + 0 + 0                                                                          
+ -----------------------------------------------------------------------------------------------------------------------------------------
+ (*) 'input'/'output' buffers are allocated in the activations buffer
+Computing AI RT data/code size (target=stm32f4)..
+ Requested memory size by section - "stm32f4" target
+ ------------------------------ -------- --------- ------- ---------
+ module                             text    rodata    data       bss
+ ------------------------------ -------- --------- ------- ---------
+ NetworkRuntime1201_CM4_GCC.a     19,912         0       0         0
+ network.o                         6,758    11,738   4,392       128
+ lib (toolchain)*                      0         0       0         0
+ ------------------------------ -------- --------- ------- ---------
+ RT total**                       26,670    11,738   4,392       128
+ ------------------------------ -------- --------- ------- ---------
+ weights                               0   219,584       0         0
+ activations                           0         0       0   102,656
+ states                                0         0       0         0
+ io                                    0         0       0         0
+ ------------------------------ -------- --------- ------- ---------
+ TOTAL                            26,670   231,322   4,392   102,784
+ ------------------------------ -------- --------- ------- ---------
+ *  toolchain objects (libm/libgcc*)
+ ** RT AI runtime objects (kernels+infrastructure)
+  Summary - "stm32f4" target
+  --------------------------------------------------
+               FLASH (ro)      %*   RAM (rw)      %
+  --------------------------------------------------
+  RT total         42,800   16.3%      4,520   4.2%
+  --------------------------------------------------
+  TOTAL           262,384            107,176
+  --------------------------------------------------
+  *  rt/total
+ Generated files (5)
+ ------------------------------------------------------------------------------------
+ network_data.h
+ network_data.c
+ network.h
+ network.c
+ network_details.h
+Creating txt report file network_generate_report.txt
+elapsed time (GENERATE): 6.716s

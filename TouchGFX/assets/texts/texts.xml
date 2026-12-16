@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="texts.xsd" Version="4.26.1">
+  <Languages>
+    <Language Id="GB" />
+  </Languages>
+  <Texts>
+    <TextGroup Id="Group2" />
+    <TextGroup Id="chinese">
+      <Text Id="__SingleUse_XL59" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">正在初始化...    &lt;value&gt;%</Translation>
+      </Text>
+    </TextGroup>
+    <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_H9BY" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">无数据</Translation>
+      </Text>
+      <Text Id="__SingleUse_YIZ8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">无数据</Translation>
+      </Text>
+      <Text Id="__SingleUse_E2GT" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">时间：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_2S7X" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI结果：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6H3E" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI弹窗时间触发(10s/30s/1min)：</Translation>
+      </Text>
+      <Text Id="__SingleUse_38FN" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">SPI图像传输开关</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q8JS" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">LIVE</Translation>
+      </Text>
+      <Text Id="__SingleUse_WLDU" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_0Z28" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">LIVE</Translation>
+      </Text>
+      <Text Id="__SingleUse_P8Z0" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI报警图像</Translation>
+      </Text>
+      <Text Id="__SingleUse_PJFJ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_KHKM" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">图像历史记录</Translation>
+      </Text>
+      <Text Id="__SingleUse_BFVC" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_I5IZ" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_2Q6P" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_6U33" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_7KCX" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_BIXP" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_199T" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_5V3Y" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_AHA6" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_YINM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6PS2" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZEX6" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_DK30" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI分析：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_WB6F" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">监控记录：&#10;时间：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_TD5E" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">水泵:</Translation>
+      </Text>
+      <Text Id="__SingleUse_D4VG" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">警报灯:</Translation>
+      </Text>
+      <Text Id="__SingleUse_RK47" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">蜂鸣器:</Translation>
+      </Text>
+      <Text Id="__SingleUse_AXEW" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">警报:</Translation>
+      </Text>
+      <Text Id="__SingleUse_W2LQ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI小界面触发(10s/30s/1min)：</Translation>
+      </Text>
+      <Text Id="__SingleUse_QZ5F" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">控制界面</Translation>
+      </Text>
+      <Text Id="__SingleUse_IMXC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">不合格水泄放阀:</Translation>
+      </Text>
+      <Text Id="__SingleUse_S7Q6" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">紫外线消毒：</Translation>
+      </Text>
+      <Text Id="__SingleUse_6134" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">PH加药泵：</Translation>
+      </Text>
+      <Text Id="__SingleUse_7JH3" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">曝气泵：</Translation>
+      </Text>
+      <Text Id="__SingleUse_F8LC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_L4NH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">流量：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_EBZR" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_WETA" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">流速：&lt;value&gt; L/min</Translation>
+      </Text>
+      <Text Id="__SingleUse_7YVZ" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">返回</Translation>
+      </Text>
+      <Text Id="__SingleUse_9DPJ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI弹窗触发(异常/时间)：</Translation>
+      </Text>
+      <Text Id="__SingleUse_98E2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI控制模式(禁用/半自动/自动)</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z3IU" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI配置</Translation>
+      </Text>
+      <Text Id="__SingleUse_P8S7" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">NULL</Translation>
+      </Text>
+      <Text Id="__SingleUse_CNV0" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">一键采纳</Translation>
+      </Text>
+      <Text Id="__SingleUse_BNSI" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_T0TK" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI提醒</Translation>
+      </Text>
+      <Text Id="__SingleUse_G4HQ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">反冲洗电磁阀：</Translation>
+      </Text>
+      <Text Id="__SingleUse_DAQ3" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">絮凝剂加药泵:</Translation>
+      </Text>
+      <Text Id="__SingleUse_30NM" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_T7EO" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_C4FR" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_K8AR" Alignment="Right" TypographyId="Default">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SKX4" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_ERE7" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">液位：&lt;value&gt;  cm</Translation>
+      </Text>
+      <Text Id="__SingleUse_OKZF" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_HHIS" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">液位MAX：&#10;&lt;value&gt;  cm</Translation>
+      </Text>
+      <Text Id="__SingleUse_S26L" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_Y6LI" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">液位MIN：&#10;&lt;value&gt;  cm</Translation>
+      </Text>
+      <Text Id="__SingleUse_34AN" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_8FE9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">平均液位：&#10;&lt;value&gt;  cm</Translation>
+      </Text>
+      <Text Id="__SingleUse_6JO4" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_8RE4" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">PH：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_GHBI" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_L6HE" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">PHMAX：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MWOF" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_KX1X" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">PHMIN：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_FTZ2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_RDAP" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">平均PH：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_294G" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_CH4J" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">TDS：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_02T8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_K79W" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">TDSMAX：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ANNL" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_H8K2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">TDSMIN：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_NBNB" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_NELR" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">平均TDS：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_YA3N" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_F1YA" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">浊度：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_FW2V" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z2JQ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">浊度MAX：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_6U8E" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_8BCB" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">浊度MIN：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_LFLF" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_MSL8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">平均浊度：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_NWRI" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_EO9I" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z4A1" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">日志</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z3IS" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI检测</Translation>
+      </Text>
+      <Text Id="__SingleUse_IBD6" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">秒/分/时：</Translation>
+      </Text>
+      <Text Id="__SingleUse_BJ8J" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">秒/分/时：</Translation>
+      </Text>
+      <Text Id="__SingleUse_4K4X" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">秒/分/时：</Translation>
+      </Text>
+      <Text Id="__SingleUse_NG0Q" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">秒/分/时：</Translation>
+      </Text>
+      <Text Id="__SingleUse_KHL6" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">秒/分/时：</Translation>
+      </Text>
+      <Text Id="__SingleUse_HBMJ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">采样状态</Translation>
+      </Text>
+      <Text Id="__SingleUse_MFDO" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">日志</Translation>
+      </Text>
+      <Text Id="__SingleUse_J6JE" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_57FI" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">实时温差：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_UC0G" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_EK3I" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">温度MIN：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_39VB" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_5GYH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">温度MAX：&#10;&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_0J6Z" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_DOLH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">温度：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_O6IV" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_Y6UC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">正常</Translation>
+      </Text>
+      <Text Id="__SingleUse_QPRB" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_XO9O" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_EMB8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt; cm</Translation>
+      </Text>
+      <Text Id="__SingleUse_V8WZ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">正常</Translation>
+      </Text>
+      <Text Id="__SingleUse_D6XN" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_K3VP" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">正常</Translation>
+      </Text>
+      <Text Id="__SingleUse_M03Q" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_IHCM" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">正常</Translation>
+      </Text>
+      <Text Id="__SingleUse_V4FX" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_HFFC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">正常</Translation>
+      </Text>
+      <Text Id="__SingleUse_FPRT" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_KRE9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">状态</Translation>
+      </Text>
+      <Text Id="__SingleUse_TFU8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_30SJ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_OKO2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MIN</Translation>
+      </Text>
+      <Text Id="__SingleUse_14R2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">8</Translation>
+      </Text>
+      <Text Id="__SingleUse_4HI0" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_MCNA" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MAX</Translation>
+      </Text>
+      <Text Id="__SingleUse_A6G6" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_0UWP" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_WH4E" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MIN</Translation>
+      </Text>
+      <Text Id="__SingleUse_K0YD" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">1000</Translation>
+      </Text>
+      <Text Id="__SingleUse_WFXO" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_3H4C" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MAX</Translation>
+      </Text>
+      <Text Id="__SingleUse_VSMD" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_0Y4I" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_M77S" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MIN</Translation>
+      </Text>
+      <Text Id="__SingleUse_SFBX" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">10</Translation>
+      </Text>
+      <Text Id="__SingleUse_9ZHO" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_IDD2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MAX</Translation>
+      </Text>
+      <Text Id="__SingleUse_MHAU" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_TCRJ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_PWUH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MIN</Translation>
+      </Text>
+      <Text Id="__SingleUse_W9X3" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">30</Translation>
+      </Text>
+      <Text Id="__SingleUse_TN1F" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ATB8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MAX</Translation>
+      </Text>
+      <Text Id="__SingleUse_4R36" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">35</Translation>
+      </Text>
+      <Text Id="__SingleUse_D5NR" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">5</Translation>
+      </Text>
+      <Text Id="__SingleUse_YJHN" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_IBOC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MAX</Translation>
+      </Text>
+      <Text Id="__SingleUse_6C8U" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">MIN</Translation>
+      </Text>
+      <Text Id="__SingleUse_8AFG" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_AXXS" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">水质安全阈值</Translation>
+      </Text>
+      <Text Id="__SingleUse_84PA" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">水质</Translation>
+      </Text>
+      <Text Id="__SingleUse_M3GZ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">  AI&#10;预警</Translation>
+      </Text>
+      <Text Id="__SingleUse_5P52" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">水位：</Translation>
+      </Text>
+      <Text Id="__SingleUse_91LL" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">应用</Translation>
+      </Text>
+      <Text Id="__SingleUse_NECU" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">应用</Translation>
+      </Text>
+      <Text Id="__SingleUse_8901" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">其他设置</Translation>
+      </Text>
+      <Text Id="__SingleUse_E526" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">液位</Translation>
+      </Text>
+      <Text Id="__SingleUse_WXH8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">系统健康度：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_T5QW" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">分析时间：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_HLFU" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">TDS</Translation>
+      </Text>
+      <Text Id="__SingleUse_VZPI" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">PH</Translation>
+      </Text>
+      <Text Id="__SingleUse_DVX1" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">ESP调试信息</Translation>
+      </Text>
+      <Text Id="__SingleUse_ZXOI" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">浊度</Translation>
+      </Text>
+      <Text Id="__SingleUse_XLV2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">温度&#10; °c</Translation>
+      </Text>
+      <Text Id="__SingleUse_S1FO" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">保存</Translation>
+      </Text>
+      <Text Id="__SingleUse_3OJW" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">连接</Translation>
+      </Text>
+      <Text Id="__SingleUse_QGSL" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_KL07" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_A2OE" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB"></Translation>
+      </Text>
+      <Text Id="__SingleUse_0UMA" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_0Q05" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">默认IP</Translation>
+      </Text>
+      <Text Id="__SingleUse_VXSH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">默认网络</Translation>
+      </Text>
+      <Text Id="__SingleUse_03JN" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">NULL</Translation>
+      </Text>
+      <Text Id="__SingleUse_VGSG" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">vivo S18</Translation>
+      </Text>
+      <Text Id="__SingleUse_K9FC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">密码：</Translation>
+      </Text>
+      <Text Id="__SingleUse_6MEN" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">账号：</Translation>
+      </Text>
+      <Text Id="__SingleUse_KU2C" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">esp8266 wifi连接状态</Translation>
+      </Text>
+      <Text Id="__SingleUse_3FRX" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">阈值配置</Translation>
+      </Text>
+      <Text Id="__SingleUse_AB2B" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">阈值配置</Translation>
+      </Text>
+      <Text Id="__SingleUse_1RO9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">网络配置</Translation>
+      </Text>
+      <Text Id="__SingleUse_WQH7" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">传感器数据</Translation>
+      </Text>
+      <Text Id="__SingleUse_UVQ2" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">在线</Translation>
+      </Text>
+      <Text Id="__SingleUse_0STW" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">在线</Translation>
+      </Text>
+      <Text Id="__SingleUse_XMBT" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">在线</Translation>
+      </Text>
+      <Text Id="__SingleUse_9A9V" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_CH3O" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_VNOH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_4RNT" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_UM3D" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">忽视</Translation>
+      </Text>
+      <Text Id="__SingleUse_TMDI" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">一键采纳</Translation>
+      </Text>
+      <Text Id="__SingleUse_W97A" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">一键分析</Translation>
+      </Text>
+      <Text Id="__SingleUse_DNP8" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_55W9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">WIFI</Translation>
+      </Text>
+      <Text Id="__SingleUse_KDQP" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">网路</Translation>
+      </Text>
+      <Text Id="__SingleUse_2W9V" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">流体</Translation>
+      </Text>
+      <Text Id="__SingleUse_CWZT" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">水质</Translation>
+      </Text>
+      <Text Id="__SingleUse_6FQH" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">警报信息</Translation>
+      </Text>
+      <Text Id="__SingleUse_E8O1" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_X7YN" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">置信度：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_F3EK" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">null</Translation>
+      </Text>
+      <Text Id="__SingleUse_I0BD" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">结果：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_DBUZ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">流体状态（边缘AI+视觉AI）</Translation>
+      </Text>
+      <Text Id="__SingleUse_C7VF" Alignment="Center" TypographyId="chinese2">
+        <Translation Language="GB">查</Translation>
+      </Text>
+      <Text Id="__SingleUse_3JWQ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">（点击查询）</Translation>
+      </Text>
+      <Text Id="__SingleUse_RO1W" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI建议：&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_YG7O" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">Time:</Translation>
+      </Text>
+      <Text Id="__SingleUse_J7MV" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_KXRU" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">云端AI分析</Translation>
+      </Text>
+      <Text Id="ResourceId1" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_Z5JS" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">New Text</Translation>
+      </Text>
+      <Text Id="__SingleUse_2G8O" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="progess_value" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_X3FE" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_DC26" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_ESNF" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">网页端：</Translation>
+      </Text>
+      <Text Id="__SingleUse_TNMY" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">ESP32:</Translation>
+      </Text>
+      <Text Id="__SingleUse_YOJZ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">网路状态</Translation>
+      </Text>
+      <Text Id="__SingleUse_FMN6" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">水质数据</Translation>
+      </Text>
+      <Text Id="__SingleUse_OIM9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_N4F9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt; mg/L</Translation>
+      </Text>
+      <Text Id="__SingleUse_KJSS" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt; NTU</Translation>
+      </Text>
+      <Text Id="__SingleUse_PFGC" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">&lt;value&gt; ℃</Translation>
+      </Text>
+      <Text Id="__SingleUse_833J" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">控制</Translation>
+      </Text>
+      <Text Id="__SingleUse_H0NG" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">TDS：</Translation>
+      </Text>
+      <Text Id="__SingleUse_OYM9" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">PH：</Translation>
+      </Text>
+      <Text Id="__SingleUse_XIQR" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">浊度：</Translation>
+      </Text>
+      <Text Id="__SingleUse_MGQV" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">温度：</Translation>
+      </Text>
+      <Text Id="__SingleUse_NUM3" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">云端AI分析</Translation>
+      </Text>
+      <Text Id="__SingleUse_K8SK" Alignment="Left" TypographyId="chinese">
+        <Translation Language="GB">&lt;value&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_Q1ZQ" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">设置</Translation>
+      </Text>
+      <Text Id="__SingleUse_XYWF" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">AI</Translation>
+      </Text>
+      <Text Id="__SingleUse_C8VM" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">数据</Translation>
+      </Text>
+      <Text Id="__SingleUse_LF9M" Alignment="Left" TypographyId="chinese2">
+        <Translation Language="GB">工业蓄水池多模态 AI 智能监测系统</Translation>
+      </Text>
+    </TextGroup>
+  </Texts>
+  <Typographies>
+    <Typography Id="Default" Font="micross.ttf" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WidgetWildcardCharacters="-., 0123456789" />
+    <Typography Id="chinese2" Font="STSONG.TTF" Size="30" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;【】；‘’，。、｛｝：“”《》？|·~！@#￥%……&amp;*（）——+" WidgetWildcardCharacters="0123456789 :APM" WildcardCharacterRanges="0x4e00-0x9fa5,0x0000-0x007f" />
+    <Typography Id="chinese" Font="STSONG.TTF" Size="20" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="!”&quot;#*%&amp;()'$+-@_, .:;?/~±×÷•º`´{}©£€^®¥_=[]¡¢|\¿&gt;&lt;【】；‘’，。、｛｝：“”《》？|·~！@#￥%……&amp;*（）——+" WildcardCharacterRanges="0x4e00-0x9fa5,0x0000-0x007f" />
+  </Typographies>
+</TextDatabase>
